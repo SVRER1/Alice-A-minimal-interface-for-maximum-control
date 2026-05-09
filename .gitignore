@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local runtime data
+kaiserin_agent/data/
+kaiserin_agent/logs/
+kaiserin_agent/models/
+
+# Generated screenshots / captures / ledgers / debug
+*.png
+*.log
+*.sqlite
+*.db
+*.bak
+*.tmp
+*.temp
+
+# Secrets / local config
+.env
+.env.local
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Local docs / scratch
+tmp/
+*.orig

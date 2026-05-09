@@ -1,0 +1,31 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-ollama>=0.3.0
+ollama>=0.1.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Voice processing
+pyaudio>=0.2.11
+SpeechRecognition>=3.10.0
+pvporcupine>=3.0.0
+faster-whisper>=1.0.3
+
+# Screen capture and image processing
+mss>=9.0.1
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.26.0
+pyautogui>=0.9.54
+pytesseract>=0.3.10
+pyperclip>=1.9.0
+
+# System monitoring
+psutil>=5.9.0
+pywin32>=306
+pycaw>=20240210
+comtypes>=1.4.4
+
+# GUI
+pystray>=0.19.0
+pywebview>=5.1
